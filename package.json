@@ -1,0 +1,11 @@
+{
+  "name": "chemcat-openclaw-skill",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "ChemCat OpenClaw skill for ingredient extraction, ingredient analysis, report generation, and chemistry myth debunking.",
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "chemcat": "node scripts/chemcat.mjs"
+  }
+}
